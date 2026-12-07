@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franziska Maier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, quiet and formal: a scholar's personal site
+   IDEA a faculty page set like a well-made journal masthead
+   PICTURE her portrait, standing on the band's floor against a ballot-yellow block
+   COLOUR white ground, passport burgundy band, rose tint, one ballot-yellow accent
+   TYPE Spectral (display) + Public Sans (text)
+   LAYOUT laptop: burgundy band, name and bio left, portrait right; phone: portrait, name, bio */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140a0d);--ink:light-dark(#1c1416,#f3e9ea);--mute:light-dark(#5d4f52,#c3b2b5);--bur:light-dark(#7a1631,#5c1024);--bur2:light-dark(#9b2747,#7a1a35);--rose:light-dark(#f7ecee,#21121a);--line:light-dark(#e6d5d9,#3a2329);--acc:#f2c14e;--link:light-dark(#7a1631,#f0a9b9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:600}
+a{color:var(--link);text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bur);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-height:56px}
+nav b{font-family:Spectral,serif;font-size:19px;font-weight:600;margin-right:auto}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:12px 0;opacity:.88}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+@media(max-width:600px){nav b{width:100%;padding-top:10px}nav .wrap{gap:0 18px}nav a{padding:6px 0 10px}}
+@media(max-width:899px){nav{position:static}}
+</style>
+<nav><div class="wrap">
+  <b>Franziska Maier</b>
+  <a href="#research">Research</a>
+  <a href="#publications">Publications</a>
+  <a href="#work-in-progress">In progress</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#cv">CV</a>
+  <a href="#outreach">Outreach</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--bur);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(46px,7vw,84px);font-weight:700}
+.role{font-size:19px;margin:18px 0 6px;font-weight:500}
+.inst{color:#f1d7dd;margin:0 0 22px}
+.bio{max-width:58ch;color:#fbeff2;margin:0 0 24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.tags li{border:1px solid #ffffff55;border-radius:999px;padding:5px 14px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:clamp(36px,5vw,64px)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--acc);color:#2a1a08}
+.btn.s{border:1px solid #ffffff88;color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.scene{margin:0 0 clamp(36px,5vw,64px);align-self:center;position:relative;max-width:340px;justify-self:center;width:100%}
+.scene::before{content:"";position:absolute;inset:22px -16px -16px 22px;background:var(--acc);border-radius:4px}
+.scene img{position:relative;display:block;width:100%;height:auto;border-radius:4px;animation:rise .9s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:780px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{order:-1;max-width:240px;justify-self:start;margin:0 0 24px}.scene::before{inset:14px -10px -10px 14px}.hero .txt{order:0}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="txt">
+    <h1>Franziska Maier</h1>
+    <p class="role">Political Scientist</p>
+    <p class="inst">Democratic Theory and Empirical Democracy Research · Institute for Social Sciences, University of Stuttgart</p>
+    <p class="bio">I study how to build resilient, responsive and inclusive democracies in the future. My work focuses on democratic process preferences, migration and citizenship, participatory and deliberative democracy as well as transnational and supranational governance. I combine democratic theory with quantitative and mixed methods, including large-N studies, experiments, and text as data approaches.</p>
+    <ul class="tags">
+      <li>Process preferences</li><li>Migration and citizenship</li><li>Deliberative democracy</li><li>Transnational governance</li>
+    </ul>
+    <div class="btns">
+      <a class="btn p" href="#publications">Publications</a>
+      <a class="btn s" href="https://scholar.google.de/citations?user=jtNxERQAAAAJ&hl=en">Google Scholar</a>
+      <a class="btn s" href="https://orcid.org/0000-0002-3611-4355">ORCID</a>
+      <a class="btn s" href="https://bsky.app/profile/franziskamaier.bsky.social">Bluesky</a>
+      <a class="btn s" href="https://www.linkedin.com/in/dr-franziska-maier-757b46b1/">LinkedIn</a>
+    </div>
+  </div>
+  <figure class="scene"><img src="portrait.jpg" alt="Portrait of Franziska Maier, seated" width="760" height="1053"></figure>
+</div></header>
+
+<style>
+.res .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,64px)}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:28px 36px}
+.themes h3{font-size:22px;font-weight:600;margin-bottom:8px}
+.themes p{margin:0;color:var(--mute)}
+.metrics{display:flex;flex-wrap:wrap;gap:18px 34px;margin-top:22px}
+.metrics div{display:flex;flex-direction:column}
+.metrics strong{font-family:Spectral,serif;font-size:40px;line-height:1;color:var(--bur2)}
+:root[data-theme=dark] .metrics strong{color:#f0a9b9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .metrics strong{color:#f0a9b9}}
+.metrics span{font-size:14px;color:var(--mute);margin-top:4px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:780px){.res .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band res" id="research"><div class="wrap">
+  <div>
+    <h2>Research</h2>
+    <div class="metrics" aria-label="Citation metrics">
+      <div><strong>28</strong><span>citations</span></div>
+      <div><strong>3</strong><span>h-index</span></div>
+      <div><strong>13</strong><span>works on Scholar</span></div>
+    </div>
+    <p class="note">Google Scholar, December 2026</p>
+  </div>
+  <div class="themes">
+    <div><h3>Democratic process preferences</h3><p>How citizens want to be governed and who they think should rule, from democratic reform to the governance preferences of cosmopolitans.</p></div>
+    <div><h3>Migration and citizenship</h3><p>Who belongs to the demos: subjective understandings of German citizenship, the boundary problem, and radical-right migration discourse.</p></div>
+    <div><h3>Participatory and deliberative democracy</h3><p>Deliberative experiments with citizens, citizens' assemblies, and the conditions under which deliberation works.</p></div>
+    <div><h3>Transnational and supranational governance</h3><p>Democracy beyond the nation state, from global citizens' assemblies to preferences for governance across borders.</p></div>
+    <div><h3>Methods</h3><p>Democratic theory combined with quantitative and mixed methods: large-N studies, experiments, and text as data.</p></div>
+  </div>
+</div></section>
+
+<style>
+.pubs{background:var(--rose)}
+.pubhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--bur);border-color:var(--bur);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.yr{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:0 24px;border-top:1px solid var(--line);padding:18px 0}
+.yr>h3{font-size:30px;font-weight:600;color:var(--bur2)}
+:root[data-theme=dark] .yr>h3{color:#f0a9b9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .yr>h3{color:#f0a9b9}}
+.yr ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.pub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px}
+.pub .t{font-weight:600;font-size:17px;line-height:1.4}
+.pub .a,.pub .v{grid-column:1;color:var(--mute);font-size:15px}
+.pub .v em{color:var(--ink)}
+.pub .c{grid-column:2;grid-row:1/span 3;align-self:start;white-space:nowrap;font-size:14px;color:var(--mute);text-align:right}
+.pub .c b{display:block;font-family:Spectral,serif;font-size:24px;color:var(--ink);line-height:1}
+.kind{display:inline-block;font-size:13px;font-weight:500;padding:1px 9px;border-radius:4px;background:var(--bg);border:1px solid var(--line);margin-left:6px;vertical-align:2px}
+.me{color:var(--ink);font-weight:600}
+.wip{margin-top:clamp(40px,5vw,64px)}
+.wip h2{margin-bottom:22px}
+.wip .yr>h3{font-size:24px}
+@media(max-width:600px){.yr{grid-template-columns:minmax(0,1fr)}.yr>h3{margin-bottom:10px}}
+</style>
+<section class="band pubs" id="publications"><div class="wrap">
+  <div class="pubhead">
+    <h2>Publications</h2>
+    <div class="filters" role="group" aria-label="Filter publications">
+      <button id="f-all" data-f="all" aria-pressed="true">All</button>
+      <button id="f-art" data-f="article" aria-pressed="false">Journal articles</button>
+      <button id="f-wp" data-f="working" aria-pressed="false">Working papers</button>
+      <button id="f-oth" data-f="other" aria-pressed="false">Other</button>
+    </div>
+  </div>
+  <div id="publist"></div>
+  <p class="note">Citation counts from <a href="https://scholar.google.de/citations?user=jtNxERQAAAAJ&hl=en">Google Scholar</a>.</p>
+  <div class="wip" id="work-in-progress">
+    <h2>Work in progress</h2>
+    <div class="yr"><h3>Books</h3><ol>
+      <li class="pub"><span class="t">Mosaic Communication: How to Make Political Communication More Productive in the 21st Century</span><span class="a">with André Bächtiger and Alexander Geisler</span><span class="v">Under contract with <em>Oxford University Press</em></span></li>
+      <li class="pub"><span class="t">A Polity on Mars</span><span class="a">with Anja Rieker, Vanessa Schwaiger, Seraphine Arnold and André Bächtiger</span><span class="v">Under contract with <em>Oxford University Press</em></span></li>
+    </ol></div>
+    <div class="yr"><h3>Articles</h3><ol>
+      <li class="pub"><span class="t">How UK and German respondents think differently about non-citizen voting rights: A replication study</span><span class="a">with Katy Tabero, Rafael Maestre and Matt Ryan</span><span class="v">Under review</span></li>
+      <li class="pub"><span class="t">The left behind, latte liberals, and democratic attitudes: Adding nuance to stereotypical expectations</span><span class="a">with Vanessa Schwaiger</span><span class="v">Under review</span></li>
+      <li class="pub"><span class="t">What kind of supranational democracy do citizens want? Evidence from Germany and Poland</span><span class="a">Single-authored</span><span class="v">Under review</span></li>
+      <li class="pub"><span class="t">Agenda-setting for citizen empowerment? Findings from transnational citizen deliberation</span><span class="a">with Nardine Alnemr, Melisa Ross and Canning Malkin</span><span class="v">Under review</span></li>
+    </ol></div>
+  </div>
+</div></section>
+
+<style>
+.teach .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,64px)}
+.teach .lead{color:var(--mute);margin-top:14px}
+.courses{list-style:none;margin:0;padding:0}
+.courses li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.courses li:last-child{border-bottom:1px solid var(--line)}
+.sem{font-weight:600;white-space:nowrap;color:var(--bur2)}
+:root[data-theme=dark] .sem{color:#f0a9b9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sem{color:#f0a9b9}}
+.courses h3{font-size:21px;font-weight:600}
+.courses p{margin:4px 0 0;color:var(--mute)}
+@media(max-width:780px){.teach .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.courses li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band teach" id="teaching"><div class="wrap">
+  <div>
+    <h2>Teaching</h2>
+    <p class="lead">Seminars in political theory and democracy research at the University of Stuttgart, taught in German.</p>
+  </div>
+  <ol class="courses">
+    <li><span class="sem">Summer 2026</span><div><h3>Migration: demokratische Herausforderung oder demokratische Chance?</h3><p>Migration: a democratic challenge or a democratic opportunity?</p></div></li>
+    <li><span class="sem">Summer 2023</span><div><h3>Transformationen von Staatsbürgerschaft in Theorie und Praxis</h3><p>Transformations of citizenship in theory and practice</p></div></li>
+    <li><span class="sem">Winter 2022/23</span><div><h3>Demokratie in der Krise? Analyse und Lösungsvorschläge für starke Demokratien im 21. Jahrhundert</h3><p>Democracy in crisis? Analysis and proposals for strong democracies in the 21st century</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.cv{background:var(--rose)}
+.cv .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,64px)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--bur2);display:grid;gap:22px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--bur2)}
+.tl li.now::before{background:var(--acc);border-color:var(--acc)}
+.tl .d{font-size:14px;color:var(--mute);white-space:nowrap}
+.tl .r{font-weight:600;display:block}
+.tl .o{color:var(--mute)}
+@media(max-width:780px){.cv .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cv" id="cv"><div class="wrap">
+  <h2>Curriculum vitae</h2>
+  <ol class="tl">
+    <li class="now"><span class="d">Since August 2026</span><span class="r">Principal Investigator</span><span class="o">DFG-funded project “The Future of Citizenship: A Deliberative Study of Opinion Formation on Voting Rights in European Migration Societies”, University of Stuttgart</span></li>
+    <li class="now"><span class="d">Since September 2022</span><span class="r">Research associate</span><span class="o">Postdoctoral researcher within the ERC-funded project “Designing Democracy on Mars and Earth”, Institute for Social Sciences, University of Stuttgart</span></li>
+    <li><span class="d">2019–2022</span><span class="r">PhD researcher, University of Stuttgart</span><span class="o">Dissertation (summa cum laude): What makes a citizen? A discursive investigation of citizenship and the boundary problem. Doctoral scholarship from the Stiftung der Deutschen Wirtschaft.</span></li>
+    <li><span class="d">2016–2018</span><span class="r">Research associate</span><span class="o">Policy evaluation at the Institut für Sozialforschung und Gesellschaftspolitik (ISG), Berlin</span></li>
+    <li><span class="d">2016</span><span class="r">Master of Public Policy (MPP), Hertie School of Governance, Berlin</span><span class="o">Master thesis: On the Road to Policy Convergence? A Comparative Case Study Analysis of Youth Employment Policy of EU Member States During and After the Eurocrisis</span></li>
+    <li><span class="d">2014–2020</span><span class="r">Freelance moderator and process facilitator</span><span class="o">Schwarzkopf-Stiftung Junges Europa, Berlin</span></li>
+    <li><span class="d">2013</span><span class="r">Bachelor of Arts in Public Management and Governance, Zeppelin University</span><span class="o">Bachelor's thesis: Alle Macht geht vom Volke aus: Stößt die Occupy-Bewegung ein neues Staatsbürgerverständnis in Deutschland an? (Power to the people: Is the Occupy movement prompting a new understanding of citizenship in Germany?)</span></li>
+  </ol>
+</div></section>
+
+<style>
+.svc .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,64px)}
+.svc .lead{color:var(--mute);margin-top:14px}
+.talks{list-style:none;margin:0;padding:0}
+.talks li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.talks li:last-child{border-bottom:1px solid var(--line)}
+.talks h3{font-size:20px;font-weight:600}
+.talks p{margin:4px 0 0;color:var(--mute)}
+.kd{display:inline-block;font-size:13px;font-weight:600;padding:1px 9px;border-radius:4px;background:var(--acc);color:#2a1a08;margin-bottom:6px}
+.svcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:32px 48px;margin-top:clamp(40px,5vw,64px)}
+.svcgrid h3{font-size:22px;font-weight:600;padding-bottom:10px;border-bottom:2px solid var(--bur2);margin-bottom:12px}
+.svcgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.svcgrid b{font-weight:600}
+.svcgrid .w{display:block;font-size:14px;color:var(--mute)}
+.svcgrid p{margin:2px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:780px){.svc .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.talks li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="outreach"><div class="wrap">
+  <div class="top">
+    <div>
+      <h2>Outreach and service</h2>
+      <p class="lead">Invited keynotes, workshops and talks (selection), followed by editorial work, networks, affiliations and awards.</p>
+    </div>
+    <ol class="talks">
+      <li><span class="sem">October 2026</span><div><span class="kd">Keynote</span><h3>Dystopia, utopia or something in between: Ideas on the future of democracy</h3><p>Fellbach Young Night of Democracy</p></div></li>
+      <li><span class="sem">March 2026</span><div><span class="kd">Keynote</span><h3>Words form reality: How language changes democracy perceptions, and what we can do about it</h3><p>International Weeks Against Racism, Vaihingen an der Enz</p></div></li>
+      <li><span class="sem">March 2025, 2026</span><div><span class="kd">Workshop</span><h3>Rationality through deliberation? How are political opinions shaped and changed?</h3><p>Spring Academy, Karlsruhe Institute of Technology (KIT)</p></div></li>
+      <li><span class="sem">November 2025</span><div><span class="kd">Discussant</span><h3>KIDEKU: Chancen von KI zur Stärkung unserer deliberativen Kultur</h3><p>Project workshop on AI and deliberation, Berlin</p></div></li>
+      <li><span class="sem">March 2025</span><div><span class="kd">Keynote</span><h3>Democracy and diversity</h3><p>Hackathon on Democracy and Diversity, Hochschul- und Wissenschaftsregion Stuttgart (Alliance of Universities and Research Institutes in Stuttgart)</p></div></li>
+    </ol>
+  </div>
+  <div class="svcgrid">
+    <div><h3>Academic publishing</h3><ul>
+      <li><span class="w">Since 2023</span><b>Co-Editor, <em>Journal of Deliberative Democracy</em></b></li>
+      <li><span class="w">Reviewer for, among others</span>European Journal of Political Research, European Political Science Review, Nations and Nationalism, International Migration Review, Governance, Journal of European Public Policy, Journal of Political Science and International Relations, Politische Vierteljahresschrift, Deutsche Nachwuchsgesellschaft für Politik- und Sozialwissenschaft (DNGPS)</li>
+    </ul></div>
+    <div><h3>Network building</h3><ul>
+      <li><span class="w">2025</span><b>Co-Lead, Global Citizens' Assembly Research Network (GloCAN)</b></li>
+      <li><span class="w">2023 · University of Stuttgart</span><b>Workshop convenor</b><p><a href="https://www.iris.uni-stuttgart.de/de/aktuelles/Between-responsible-and-responsive-democratic-governance-Imagining-intelligent-democratic-futures-in-the-21st-century/">Between responsible and responsive democratic governance: Imagining intelligent democratic futures in the 21st century</a></p></li>
+      <li><span class="w">2023 · ECPR General Conference, Prague</span><b>Section convenor</b><p>(Re)setting the boundaries: From democratic innovations to participatory self-governance</p></li>
+    </ul></div>
+    <div><h3>Affiliations</h3><ul>
+      <li><b>Country Expert</b><p>Global Citizenship Observatory (GLOBALCIT), European University Institute, Florence</p></li>
+      <li><b>Research Associate</b><p>Centre for Deliberative Democracy and Global Governance, University of Canberra</p></li>
+    </ul></div>
+    <div><h3>Awards</h3><ul>
+      <li><b>University of Stuttgart Best Paper Award</b><p>For our work on non-citizen voting rights, published in the <em>European Journal of Political Research</em></p></li>
+      <li><b>Doctoral scholarship</b><p>Stiftung der Deutschen Wirtschaft (Foundation of German Business)</p></li>
+    </ul></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--bur);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:28px 48px;align-items:start}
+.contact h2{color:#fff}
+.contact p{margin:0 0 6px;color:#fbeff2}
+.contact a{color:#fff}
+.contact .k{font-size:14px;color:#f1d7dd;margin-bottom:4px}
+footer{background:var(--bur);color:#f1d7dd;font-size:14px;padding:0 max(5vw,16px) 28px}
+footer .wrap{border-top:1px solid #ffffff33;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+footer a{color:#fff}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Contact</h2></div>
+  <div>
+    <p class="k">Office</p>
+    <p>Institut für Sozialwissenschaften<br>Universität Stuttgart<br>Breitscheidstr. 2<br>70174 Stuttgart, Germany</p>
+  </div>
+  <div>
+    <p class="k">Email and office hours</p>
+    <p><a href="mailto:franziska.maier@sowi.uni-stuttgart.de">franziska.maier@sowi.uni-stuttgart.de</a></p>
+    <p>Office hours by appointment, arranged by email.</p>
+  </div>
+  <div>
+    <p class="k">Elsewhere</p>
+    <p><a href="https://bsky.app/profile/franziskamaier.bsky.social">Bluesky</a> · <a href="https://www.linkedin.com/in/dr-franziska-maier-757b46b1/">LinkedIn</a></p>
+    <p><a href="https://scholar.google.de/citations?user=jtNxERQAAAAJ&hl=en">Google Scholar</a> · <a href="https://www.sowi.uni-stuttgart.de/institut/team/Maier-00007/">University profile</a></p>
+    <p>ORCID <a href="https://orcid.org/0000-0002-3611-4355">0000-0002-3611-4355</a></p>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <span>© 2026 Franziska Maier</span>
+  <span><a href="mailto:franziska.maier@sowi.uni-stuttgart.de">Email</a> · <a href="https://bsky.app/profile/franziskamaier.bsky.social">Bluesky</a> · <a href="https://www.linkedin.com/in/dr-franziska-maier-757b46b1/">LinkedIn</a> · <a href="https://scholar.google.de/citations?user=jtNxERQAAAAJ&hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0002-3611-4355">ORCID</a></span>
+</div></footer>
+
+<script>
+{
+const pubs=[
+ {y:2026,k:"article",t:"Who Should Rule for Cosmopolitans? Linking Cosmopolitan Orientations and Governance Preferences",a:"F. Maier",v:"<em>Global Networks</em> 26 (4), e70073",c:0},
+ {y:2026,k:"article",t:"Migration discourses from the radical right: Mapping and testing potential for political mobilization",a:"F. Veri, F. Maier",v:"<em>Political Psychology</em> 47 (1), e70004",c:5},
+ {y:2025,k:"article",t:"Die Mischung macht's! Bürgerwünsche zur Reform der Parteiendemokratie",a:"A. Bächtiger, S. Arnold, F. Maier, A. Rieker, V. Schwaiger, E.-M. Trüdinger",v:"<em>Aus Politik und Zeitgeschichte</em> 27–28/2025 (Parteiendemokratie)",c:0},
+ {y:2025,k:"working",t:"Reimagining Governance on Mars and Earth: How Citizens Envision Future Institutional Designs",a:"V. Schwaiger, A. Rieker, F. Maier, A. Bächtiger",v:"Preprint, OSF",c:1},
+ {y:2025,k:"working",t:"Who should rule for cosmopolitans? Governance preferences of globalization winners",a:"F. Maier",v:"Preprint, OSF",c:0},
+ {y:2025,k:"other",t:"Review of Research Methods in Deliberative Democracy, ed. S. A. Ercan, H. Asenbaum, N. Curato and R. F. Mendonça (Oxford University Press, 2022)",a:"F. Maier",v:"<em>Critical Policy Studies</em> 19 (2), 367–369",c:0,tag:"Book review"},
+ {y:2024,k:"article",t:"Reflecting on the boundaries of the demos: A virtual deliberative experiment with German citizens",a:"F. Maier, A. Bächtiger",v:"<em>European Journal of Political Research</em> 63 (2), 498–519",c:9},
+ {y:2023,k:"working",t:"Agenda-Setting in Transnational and Global Citizens' Assemblies",a:"F. Maier, C. Malkin, N. Alnemr",v:"Technical paper, Global Citizens' Assembly Network",c:0},
+ {y:2023,k:"other",t:"Deliberative democracy in a neoliberal academy",a:"F. Maier, L. Parry, S. Bussu, M. Ehsassi, A. Lima, A. van den Akker",v:"<em>Deliberative Democracy Digest</em>, January 2023",c:0,tag:"Commentary"},
+ {y:2022,k:"other",t:"What makes a citizen? A discursive investigation of citizenship and the boundary problem",a:"F. Maier",v:"Doctoral dissertation, University of Stuttgart",c:1,tag:"Dissertation"},
+ {y:2021,k:"article",t:"Citizenship from below: Exploring subjective perspectives on German citizenship",a:"F. Maier",v:"<em>Political Research Exchange</em> 3 (1), 1934048",c:12},
+ {y:2019,k:"other",t:"Evaluation der Offshore-ArbZV",a:"R. Duus, M. Fertig, H. Hägele, R. Kleinemeier, F. Maier, H. Puhe, O. Schweers, et al.",v:"Research report",c:0,tag:"Report"},
+ {y:2018,k:"other",t:"Evaluation des Sonderprogramms „Förderung der beruflichen Mobilität von ausbildungsinteressierten Jugendlichen aus Europa (MobiPro-EU)“: Abschlussbericht",a:"B. Boockmann, L. Fervers, K. Hunger, R. Kleinemeier, P. Kugler, M. Kusche, et al.",v:"Tübingen: IAW; Berlin: ISG",c:0,tag:"Report"},
+ {y:2016,k:"other",t:"On the Road to Policy Convergence? A Comparative Case Study Analysis of Youth Employment Policy of EU Member States During and After the Eurocrisis",a:"F. Maier",v:"Master's thesis, Hertie School of Governance",c:0,tag:"Thesis"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const hl=a=>esc(a).replace("F. Maier",'<span class="me">F. Maier</span>');
+const list=document.getElementById("publist");
+const render=f=>{
+  const sel=pubs.filter(p=>f==="all"||p.k===f);
+  const years=[...new Set(sel.map(p=>p.y))];
+  list.innerHTML=years.map(y=>`<div class="yr"><h3>${y}</h3><ol>${sel.filter(p=>p.y===y).map(p=>`<li class="pub"><span class="t">${esc(p.t)}${p.tag?`<span class="kind">${esc(p.tag)}</span>`:p.k==="working"?'<span class="kind">Working paper</span>':""}</span><span class="a">${hl(p.a)}</span><span class="v">${p.v}</span><span class="c">${p.c?`<b>${p.c}</b>cited`:""}</span></li>`).join("")}</ol></div>`).join("");
+};
+render("all");
+document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+  render(b.dataset.f);
+}));
+
+}
+</script>
+</body>
+</html>
